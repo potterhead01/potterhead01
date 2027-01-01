@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Abhishek</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
 
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=abhishekanand2507&label=Profile%20views&color=0e75b6&style=flat" alt="abhishekanand2507" /> </p>
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=potterhead01&label=Profile%20views&color=0e75b6&style=flat" alt="potterhead01" /> </p>
 
 - 🔭 I’m currently working on [My Own Projects](Private for now)
