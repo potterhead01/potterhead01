@@ -1,7 +1,6 @@
 <h1 align="center">Hi 👋, I'm Abhishek</h1>
 <h3 align="center">A passionate frontend developer from India</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=abhishekanand2507&label=Profile%20views&color=0e75b6&style=flat" alt="abhishekanand2507" /> </p>
+<img align= "right" alt= "coding" width=400 src="https://media0.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=potterhead01&label=Profile%20views&color=0e75b6&style=flat" alt="potterhead01" /> </p>
 
@@ -9,7 +8,9 @@
 
 - 🌱 I’m currently learning **Python, Rust, VM**
 
-- 🤝 I’m looking for help with **Rust C++**
+- 🤝 I’m looking for help with **Rust C++ also To Be A Good Devloper**
+
+-  💬 Ask me about ** Making Custom Roms**
 
 - 📫 How to reach me **anandabhishek312@gmail.com**
 
